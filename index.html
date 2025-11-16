@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <h2 class="logo">Portfolio</h2>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="hero slide">
+    <div class="hero-left">
+      <h1>Hello, I'm <span class="gradient-text">Renuka Sri Bhavani</span></h1>
+      <p>Full Stack Developer | Web Designer | Programmer</p>
+
+      <p class="contact-info">
+        📞 9573457794<br>
+        📧 renukasribhavani555@gmail.com
+      </p>
+
+      <button onclick="scrollToContact()">Hire Me</button>
+    </div>
+
+    <div class="hero-right">
+      <div class="profile-frame">
+        <img src="profile.jpg" alt="Profile Photo">
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="slide">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate and dedicated student who is highly interested in full-stack 
+      web development, interactive UI/UX designing, and modern frontend technologies.
+
+      I love building visually appealing, responsive, and user-friendly websites with 
+      clean design and smooth functionality. My technical skills include HTML, CSS, 
+      JavaScript, React, MongoDB, and Java. I also enjoy problem-solving and exploring 
+      new tools, frameworks, and creative design concepts.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="slide">
+    <h2>Skills</h2>
+    <div class="skills-list">
+      <div>HTML</div>
+      <div>CSS</div>
+      <div>JavaScript</div>
+      <div>React</div>
+      <div>MongoDB</div>
+      <div>Java</div>
+      <div>Python</div>
+      <div>C Programming</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="slide">
+    <h2>Projects</h2>
+
+    <div class="projects-grid">
+      <a href="https://bhavanigajula.github.io/Mern/weather.html" target="_blank" class="btn">
+      <div class="project-box">
+        <h3>Weather App</h3>
+        <p>Real-time weather update app using API integration.</p>
+      </div>
+      </a>
+      
+      <a href="https://bhavanigajula.github.io/Mern/todo.html" target="_blank" class="btn">
+      <div class="project-box">
+        <h3>TODO List</h3>
+        <p>A task manager build using HTML, CSS, JS</p>
+      </div>
+      </a>
+
+      <a href="https://bhavanigajula.github.io/Mern/expense.html" target="_blank" class="btn">
+      <div class="project-box">
+        <h3>Expense tracker</h3>
+        <p>A Expense tracker to track income,balance and expense.</p>
+      </div>
+      </a>
+
+      <a href="https://bhavanigajula.github.io/Mern/click.html" target="_blank" class="btn">
+      <div class="project-box">
+        <h3>Event</h3>
+        <p>A Event that changes colour wile pressing start button and stop while mouse hover over stop button.</p>
+      </div>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education" class="slide">
+    <h2>Education</h2>
+
+    <div class="edu-box">
+      <h3>B.Tech – Information Technology</h3>
+      <p>Sasi Institute of Technology & Engineering | 2023–2027</p>
+    </div>
+
+    <div class="edu-box">
+      <h3>Intermediate</h3>
+      <p>Sasi Junior College | 2021–2023</p>
+    </div>
+
+    <div class="edu-box">
+      <h3>School</h3>
+      <p>Sasi | 2020–2021</p>
+    </div>
+
+  </section>
+
+  <!-- CERTIFICATES -->
+  <section id="certificates" class="slide">
+    <h2>Certificates</h2>
+
+    <div class="cert-box">
+      <h3>MERN Certification</h3>
+      <p>Issued by Purple Lane</p>
+      <a href="MernCertificate.jpg" target="_blank">View Certificate</a>
+    </div>
+
+    <div class="cert-box">
+      <h3>GEN-AI Certification</h3>
+      <p>Issued by Oracle</p>
+      <a href="GENCertificate.jpg" target="_blank">View Certificate</a>
+    </div>
+
+    <div class="cert-box">
+      <h3>Full Stack Python Certification</h3>
+      <p>Issued by Spypro</p>
+      <a href="certificate3.jpg" target="_blank">View Certificate</a>
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="slide">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name">
+      <input type="email" placeholder="Your Email">
+      <textarea placeholder="Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+<script src="script.js"></script>
+</body>
+</html>

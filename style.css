@@ -1,0 +1,296 @@
+/* IMPORT FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* GLOBAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #0d0d0d;
+  color: #fff;
+  scroll-snap-type: y mandatory;
+  overflow-y: scroll;
+  height: 100vh;
+  font-size: 20px; /* Increased base font size */
+}
+
+.slide {
+  height: 100vh;
+  scroll-snap-align: start;
+  padding: 120px 70px;
+}
+
+/* NAVBAR */
+nav {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 25px 70px;
+  background: rgba(0,0,0,0.75);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #222;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 34px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #00d2ff, #3a47d5);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 35px;
+}
+
+nav ul li a {
+  color: #dddddd;
+  text-decoration: none;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #00d2ff;
+}
+
+/* HERO SECTION */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #00d2ff, #3a47d5);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero-left h1 {
+  font-size: 3.8rem;
+  font-weight: 700;
+}
+
+.hero-left p {
+  margin-top: 15px;
+  font-size: 1.7rem;
+}
+
+.contact-info {
+  margin-top: 20px;
+  line-height: 40px;
+  font-size: 1.4rem;
+}
+
+.hero-left button {
+  margin-top: 25px;
+  padding: 15px 40px;
+  font-size: 22px;
+  font-weight: 600;
+  background: linear-gradient(90deg, #00d2ff, #3a47d5);
+  border: none;
+  color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.hero-left button:hover {
+  transform: scale(1.08);
+}
+
+.profile-frame {
+  width: 380px;
+  height: 450px;
+  background: #0f1b2d;
+  border-radius: 22px;
+  padding: 18px;
+  box-shadow: 0 0 25px rgba(0,255,255,0.25);
+}
+
+.profile-frame img {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+}
+
+/* ABOUT SECTION */
+#about h2 {
+  font-size: 3rem;
+  color: #00d2ff;
+  margin-bottom: 20px;
+}
+
+#about p {
+  font-size: 1.4rem;
+  line-height: 2.2rem;
+  max-width: 900px;
+  text-align: justify;
+}
+
+/* SKILLS */
+.skills-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.skills-list div {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #333;
+  font-size: 1.4rem;
+  transition: 0.3s ease;
+}
+
+.skills-list div:hover {
+  border-color: #00d2ff;
+  transform: scale(1.06);
+}
+
+/* PROJECTS */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+.project-box {
+  background: #111;
+  padding: 30px;
+  margin: 20px 0;
+  border-radius: 15px;
+  border-left: 6px solid #00d2ff;
+  box-shadow: 0 0 18px rgba(0, 0, 0, 0.6);
+  transition: 0.3s;
+}
+
+.project-box:hover {
+  transform: translateY(-5px);
+  border-left-color: #3a47d5;
+  box-shadow: 0 5px 20px rgba(0, 200, 255, 0.3);
+}
+
+.project-box h3 {
+  font-size: 2rem;
+  color: #00d2ff;
+}
+
+.project-box p {
+  font-size: 1.3rem;
+  color: #bbbbbb;
+  margin-top: 10px;
+}
+
+/* EDUCATION */
+.edu-box {
+  background: #111;
+  padding: 25px;
+  border-radius: 12px;
+  margin: 20px 0;
+  border-left: 6px solid #3a47d5;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+  transition: 0.3s ease;
+}
+
+.edu-box:hover {
+  transform: translateX(10px);
+}
+
+.edu-box h3 {
+  font-size: 1.8rem;
+  color: #00d2ff;
+}
+
+.edu-box p {
+  color: #ccc;
+  font-size: 1.2rem;
+}
+
+/* CERTIFICATES */
+.cert-box {
+  background: #111;
+  padding: 30px;
+  border-radius: 15px;
+  margin: 20px 0;
+  box-shadow: 0 0 15px rgba(0,0,0,0.6);
+  border: 1px solid #333;
+  transition: 0.3s ease;
+}
+
+.cert-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0,200,255,0.3);
+}
+
+.cert-box h3 {
+  font-size: 1.8rem;
+  color: #00d2ff;
+}
+
+.cert-box p {
+  color: #bbbbbb;
+  margin-top: 5px;
+}
+
+.cert-box a {
+  margin-top: 15px;
+  display: inline-block;
+  padding: 12px 22px;
+  background: linear-gradient(to right, #00d2ff, #3a47d5);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 7px;
+  font-size: 1.1rem;
+  transition: 0.3s ease;
+}
+
+.cert-box a:hover {
+  transform: scale(1.07);
+}
+
+/* CONTACT FORM */
+form input,
+form textarea {
+  width: 100%;
+  padding: 15px;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  color: #fff;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+form textarea {
+  height: 140px;
+}
+
+form button {
+  padding: 15px 20px;
+  width: 100%;
+  background: linear-gradient(90deg, #00d2ff, #3a47d5);
+  border-radius: 10px;
+  border: none;
+  font-size: 1.4rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+form button:hover {
+  transform: scale(1.08);
+}
